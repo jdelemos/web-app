@@ -16,4 +16,9 @@ import { Child } from '../child/child';
 export class Parent {
 
   parentString: string = 'Hello from Parent';
+  childMessage: string = '';
+
+  handleChildMessage(message: string) {
+    this.childMessage = message;
+  }
 }

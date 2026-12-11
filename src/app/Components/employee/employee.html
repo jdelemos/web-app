@@ -1,0 +1,13 @@
+<p>Going to start with basic property binding and event handling in Angular</p>
+
+number input for base salary:
+<input type="number" [(ngModel)]="base">
+number input for bonus:
+<input type="number" [(ngModel)]="bonus"><br>
+<br><button (click)="showFinalSalary()">Calculate Final Salary </button>
+
+<br>
+<!--if seems to work so much better the *ngIf directive-->
+@if (flagShow) {
+    <p>Total Salary: {{ final }}</p>
+}

@@ -12,7 +12,13 @@ import { RouterModule } from '@angular/router';
 })
 export class Child {
   @Input() childString: string = '';
-  @Output() childEvent: EventEmitter<string> = new EventEmitter<string>();
+  // EventEmitter to notify the parent component, think of it like a function
+  @Output() notify = new EventEmitter(); 
+
+  SendMessage() {
+    //here we are calling the notify EventEmitter to send a message to the parent component
+    this.notify.emit('Message from child');
+  }
 
 
 }

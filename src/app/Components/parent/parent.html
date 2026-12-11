@@ -1,5 +1,10 @@
-<p>parent works!</p>
+<div class="parent-box">
 
-<app-child [childString]="'Hello from parent'"></app-child>
+<h1> Parent Component </h1>
 
+<h3> Child component nested within Parent</h3>
+<!-- This dollar event contains the data which we wanted to send from the child to parent-->
+<app-child (notify)="handleChildMessage($event)"></app-child>
+<h3>{{childMessage}}</h3>
 
+</div>

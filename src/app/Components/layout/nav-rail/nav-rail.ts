@@ -1,6 +1,7 @@
 // nav-rail.component.ts
 import { Component, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import { Employee } from '../../employee/employee';
 
 interface NavItem {
   label: string;
@@ -23,7 +24,8 @@ export class NavRail {
     { label: 'Projects', icon: '📁', route: '/new-comp/new-comp' },
     { label: 'Music', icon: '🎵', route: '/sec' },
     { label: 'Parent', icon: '👤', route: '/parent' },
-    { label: 'Child', icon: '👶', route: '/child' }
+    { label: 'Child', icon: '👶', route: '/child' },
+    { label: 'Employee', icon: '👔', route: '/employee' }
   ];
  
 
